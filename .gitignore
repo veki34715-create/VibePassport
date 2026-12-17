@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+test-results/
+playwright-report/
+coverage/
+.env*
+*.zip
+!src/sample.zip
